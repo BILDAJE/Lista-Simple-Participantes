@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Asistencia simple</title>
+</head>
+<body>
+
+<h1>Lista de participantes</h1>
+	<form onsubmit="return false">
+		<label>Añadir persona:
+			<input type="text" name="persona" id="entrada">		
+		</label>
+		<br>
+		<label> Acepta nuestras condiciones
+		<input type="checkbox" name="valida" id="validacion" onchange="validarCondiciones()">
+		</label>
+		<br>	
+		<input type="submit" id="boton" onclick="anyadirPersona()" disabled>
+	</form>
+	
+ <ul  id="lista">
+
+</ul>	
+
+<script src="script.js"></script>
+
+</body>
+</html>
